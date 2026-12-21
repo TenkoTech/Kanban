@@ -1,0 +1,74 @@
+{
+  "schema": "tenko.public-plugin/v1",
+  "id": "tenko.workspace.kanban",
+  "tag": "v0.20.0",
+  "files": [
+    {
+      "path": ".gitattributes",
+      "bytes": 8,
+      "sha256": "705fd4d6451a31d36b3df7de96f83f30ac976c9b4a6d1e51671d8e2f33e2d0da"
+    },
+    {
+      "path": ".gitignore",
+      "bytes": 32,
+      "sha256": "7dd2439768760670fa458f9401e5b006c1613ee91d1be347b7b6b57a215de9be"
+    },
+    {
+      "path": "Cargo.lock",
+      "bytes": 8590,
+      "sha256": "53274833997179f6e4f4d5592a086e82f94e8b25cdcaf517ccdf19305ad799d2"
+    },
+    {
+      "path": "Cargo.toml",
+      "bytes": 215,
+      "sha256": "f614e556704e63e1b538ee13ab53d6bc2442f1fe10582c13e7c2e08c2c069d55"
+    },
+    {
+      "path": "README.md",
+      "bytes": 2240,
+      "sha256": "681784b741681d39ac6c772dab70c0a26505f27b9bb4d0f767592fde6b8c2496"
+    },
+    {
+      "path": "manifest.json",
+      "bytes": 2978,
+      "sha256": "c05a337d006afd15505f5204c062dc30875a6a4bb4ca378765c773717c2f2a27"
+    },
+    {
+      "path": "sdk/Cargo.toml",
+      "bytes": 148,
+      "sha256": "826907f57dd6c29fa371e7ba34f990144c40568654262017c31a80bc195cd703"
+    },
+    {
+      "path": "sdk/src/lib.rs",
+      "bytes": 41864,
+      "sha256": "75a1e66de8ef3650f079fdb1c3e4d0383c5d82f305571fc164d5495ec8c4e195"
+    },
+    {
+      "path": "src/lib.rs",
+      "bytes": 5018,
+      "sha256": "372f2cbd6f8801bb1d818c9a28a693e4e08b163b1da3bdd60201f5ec46597dad"
+    },
+    {
+      "path": "wit/public-services-v1.wit",
+      "bytes": 483,
+      "sha256": "89825407bf93d0a591113bccbce670f7e3c4b2dc504f526b1f131faf7f5bc427"
+    },
+    {
+      "path": "wit/public-widget-v1.wit",
+      "bytes": 544,
+      "sha256": "f97ec5d5be70e32a58bb569d73c24142699305b515cd0a6261e204653ff935c9"
+    }
+  ],
+  "assets": [
+    {
+      "path": "59554f8f3b643d1512c2dee1f387741f89994a9744ff6b4a77cb2d3d92b92d12.json",
+      "bytes": 63803,
+      "sha256": "59554f8f3b643d1512c2dee1f387741f89994a9744ff6b4a77cb2d3d92b92d12"
+    },
+    {
+      "path": "tenko.workspace.kanban-0.20.0.tar.gz",
+      "bytes": 91328,
+      "sha256": "919008d25587750401a5d8fa9ec3d9597be3336007ae0e7f6e22025edbafae7d"
+    }
+  ]
+}

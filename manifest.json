@@ -1,0 +1,119 @@
+{
+  "id": "tenko.workspace.kanban",
+  "name": "Kanban",
+  "version": "0.20.0",
+  "description": "Arrange the board and library, set column defaults and choose a board template.",
+  "runtime": "wasm",
+  "component": "plugin.component.wasm",
+  "minApiVersion": "1.0.0",
+  "capabilities": {},
+  "contributes": {
+    "workspace": {
+      "widget": "view",
+      "surface": "kanban",
+      "sources": [
+        "tasks",
+        "metadata"
+      ]
+    },
+    "widgets": [
+      {
+        "id": "view",
+        "label": "Kanban",
+        "icon": "layout",
+        "menus": [
+          "panel"
+        ],
+        "formFactors": [
+          "desktop"
+        ],
+        "size": {
+          "width": 670,
+          "height": 500
+        }
+      }
+    ],
+    "settings": {
+      "fields": [
+        {
+          "id": "editor-view",
+          "type": "select",
+          "label": "Board layout",
+          "description": "Standard is Tenko's own board and library. Review shows compact cards with the due date first, then priority and tags, and roots the tree by priority. A personal copy can reorder the corner controls, card details and buttons, Root by and the library.",
+          "default": "standard",
+          "options": [
+            {
+              "value": "standard",
+              "label": "Standard"
+            },
+            {
+              "value": "review",
+              "label": "Review"
+            }
+          ]
+        },
+        {
+          "id": "card-limit",
+          "type": "number",
+          "label": "Cards per column before warning (0 disables)",
+          "default": 0,
+          "min": 0,
+          "max": 99,
+          "integer": true,
+          "step": 1
+        },
+        {
+          "id": "column-width",
+          "type": "number",
+          "label": "Default board column width (px)",
+          "default": 260,
+          "min": 160,
+          "max": 640,
+          "integer": true,
+          "step": 1
+        },
+        {
+          "id": "new-document",
+          "type": "select",
+          "label": "New boards",
+          "default": "standard",
+          "options": [
+            {
+              "value": "standard",
+              "label": "Backlog, In Progress, Done"
+            },
+            {
+              "value": "review",
+              "label": "Delivery with review"
+            },
+            {
+              "value": "personal",
+              "label": "Personal workflow"
+            },
+            {
+              "value": "flow",
+              "label": "Track blockers"
+            }
+          ]
+        }
+      ]
+    },
+    "orchestration": {
+      "intent": "kanban",
+      "description": "Organize a Kanban board, move task cards between columns and review board deadlines.",
+      "keywords": [
+        "kanban",
+        "task board",
+        "board columns",
+        "move card",
+        "board cards",
+        "swimlane"
+      ],
+      "domains": [
+        "tasks",
+        "lists",
+        "navigation"
+      ]
+    }
+  }
+}
