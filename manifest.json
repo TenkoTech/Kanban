@@ -1,9 +1,26 @@
 {
   "id": "tenko.workspace.kanban",
   "name": "Kanban",
-  "version": "0.20.0",
+  "version": "0.20.1",
   "description": "Arrange the board and library, set column defaults and choose a board template.",
   "runtime": "wasm",
+  "activation": {
+    "fileExtensions": [
+      ".kanban"
+    ]
+  },
+  "services": {
+    "required": [
+      "settings",
+      "document"
+    ],
+    "optional": [
+      "undo",
+      "tasks",
+      "metadata",
+      "history"
+    ]
+  },
   "component": "plugin.component.wasm",
   "minApiVersion": "1.0.0",
   "capabilities": {},
